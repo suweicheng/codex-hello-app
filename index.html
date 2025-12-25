@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codex Hello App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Codex Hello App</h1>
+    <div class="card">
+      <label class="visually-hidden" for="name-input">请输入你的名字</label>
+      <input id="name-input" type="text" placeholder="输入你的名字" autocomplete="name" />
+      <button id="start-button" type="button">开始</button>
+      <p id="result" class="result" aria-live="polite"></p>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
